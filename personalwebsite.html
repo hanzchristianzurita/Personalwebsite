@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>ICT10 - Hanz Zurita</title>
+  
+  <meta name="viewport" content="width=1200">
+  
+  <style>
+    body {
+      margin: 0;
+      min-width: 1200px;
+      font-family: "Times New Roman";
+    }
+    
+    /* HEADER */
+    header,
+    footer {
+      background: #0a55a3;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 25px;
+    }
+    
+    /* TOP NAVIGATION */
+    .topnav {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      background: yellow;
+      display: flex;
+      flex-direction: row;
+    }
+    
+    .topnav li {
+      float: none;
+    }
+    
+    .topnav li a {
+      display: block;
+      color: red;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    
+    .topnav li a:hover {
+      background: lightgreen;
+    }
+    
+    /* DROPDOWN */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background: yellow;
+      min-width: 250px;
+      z-index: 1;
+    }
+    
+    .dropdown-content a {
+      display: block;
+      color: red;
+      padding: 12px 16px;
+    }
+    
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    
+    /* MAIN CONTAINER */
+    .container {
+      display: flex;
+      min-height: 300px;
+    }
+    
+    /* SIDEBAR */
+    nav.sidebar {
+      width: 150px;
+      background: yellow;
+      padding: 20px;
+      flex-shrink: 0;
+    }
+    
+    nav.sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    
+    nav.sidebar li {
+      display: block;
+      float: none;
+      margin-bottom: 20px;
+    }
+    
+    nav.sidebar a {
+      text-decoration: none;
+      color: #003366;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    
+    /* CONTENT */
+    main#content {
+      flex: 1;
+      padding: 20px;
+      background: #f8f8f8;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <header>
+    <img src="IMG_4209.jpeg" style="width:250px; height:250px;">
+    
+    <h1>ICT10-2026-2027</h1>
+    <h2>Hanz Christian P.Zurita</h2>
+    <h4>Santo Domingo Integrated High School</h4>
+    <p>Batang Santo likas na mabait, matalino, at aktibo!</p>
+  </header>
+  
+  <ul class="topnav">
+    
+    <li><a href="https://depedsantarosa.ph/">Home</a></li>
+    
+    <li class="dropdown">
+      <a href="#">Term 1</a>
+      <div class="dropdown-content">
+        <a href="/HANZIE/IMG_4011.jpeg">Visual Arts-activity</a>
+        <a href="/HANZIE/IMG_4011.jpeg">Computer</a>
+        
+      </div>
+    </li>
+    
+    <li class="dropdown">
+      <a href="#">Term 2</a>
+      <div class="dropdown-content">
+        <a href="/Working with Elements.html">Activity 1 - Working with Elements</a>
+        <a href="/hanzzurita 10 makiling/Working with Attributes.html">Activity 2 - Working with Attributes</a>
+        <a href="/HANZIE/activity/activity.html">Activity 3 - Images</a>
+        <a href="/HANZIE/activity/activity3.html">Activity 3 - Pictures</a>
+        <a href="/HANZIE/borders.html">Activity 4 - Borders</a>
+        <a href="/HANZIE/activity/link.html">Activity 5 - Links</a>
+        <a href="/HANZIE/activity/link.html">Activity 6 - Links</a>
+        <a href="/HANZIE/list1.html">Activity 7 - List</a>
+        <a href="/HANZIE/table1.html">Activity 8 - Table</a>
+        <a href="/HANZIE/activity/link.html">Activity 9 - Links</a>
+        <a href="/HANZIE/transition.html">Activity 10 - Transition</a>
+        <a href="/hanzzurita 10 makiling/animation.html">Animation</a>
+      </div>
+    </li>
+    
+    <li class="dropdown" onmouseenter="loadContent('term3')">
+      <a href="javascript:void(0)">Term 3</a>
+      
+      </div>
+    </li>
+    </div>
+    </li>
+    
+    <li class="dropdown">
+      <a href="#">About</a>
+      <div class="dropdown-content">
+        <a href="https://www.facebook.com/share/1M4CKHDFBB/?mibextid=wwXIfr">About Me</a>
+      </div>
+    </li>
+    
+  </ul>
+  
+  <div class="container">
+    
+    <nav class="sidebar">
+      <ul>
+        <li><a onclick="loadContent('home')">Mission</a></li>
+        <li><a onclick="loadContent('info1')">Vision</a></li>
+        <li><a onclick="loadContent('info2')">Core Values</a></li>
+        <li><a onclick="loadContent('info3')">Philosophy</a></li>
+      </ul>
+    </nav>
+    
+    <main id="content">
+      <h2>Welcome SDIHS!</h2>
+      <p>Batang Santo likas na mabait, matalino at aktibo!</p>
+      <p>10-Makiling</p>
+    </main>
+    
+  </div>
+  
+  <footer>
+    <p>&copy; SDIHS - Grade 10 - Makiling</p>
+  </footer>
+  
+  <script>
+    function loadContent(section) {
+      
+      var content = document.getElementById("content");
+      
+      if (section == "home") {
+        content.innerHTML = `
+<h2>MISSION</h2>
+<p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education.</p>
+`;
+      }
+      
+      else if (section == "info1") {
+        content.innerHTML = `
+<h2>VISION</h2>
+<p>We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.</p>
+`;
+      }
+      
+      else if (section == "info2") {
+        content.innerHTML = `
+<h2>CORE VALUES</h2>
+<p>Maka-Diyos, Maka-tao, Makakalikasan, at Makabansa.</p>
+`;
+      }
+      
+      else if (section == "info3") {
+        content.innerHTML = `
+<h2>PHILOSOPHY</h2>
+<p>The Department of Education believes that every Filipino has the right to quality education.</p>
+`;
+      }
+      
+      /* TERM 3 ANIMATION */
+      else if (section == "term3") {
+        content.innerHTML = `
+
+<br><br><br>
+
+<marquee>
+SCHOOL YEAR 2026-2027
+</marquee>
+
+<marquee>
+<h1>GOODBYE!</h1>
+</marquee>
+
+<marquee scrollamount="10">
+<h1>PRESENTED BY: Hanz Zurita</h1>
+</marquee>
+
+<marquee direction="right">
+<h2>GRADE 10 Makiling</h2>
+</marquee>
+
+<marquee direction="up" height="100">
+<h4>SDIHS</h4>
+</marquee>
+
+<marquee direction="down" height="100">
+ICT10
+</marquee>
+
+`;
+        
+      }
+      
+    }
+  </script>
+  
+</body>
+
+</html>
